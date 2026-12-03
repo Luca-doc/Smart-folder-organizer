@@ -1,6 +1,3 @@
------BEGIN PGP SIGNED MESSAGE-----
-Hash: SHA512
-
 import argparse
 import logging
 import shutil
@@ -92,13 +89,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
------BEGIN PGP SIGNATURE-----
-
-wrsEARYKAG0FgmsQf5wJEGk+RdxQv29tRRQAAAAAABwAIHNhbHRAbm90YXRp
-b25zLm9wZW5wZ3Bqcy5vcme5kFBf1hAGLzXUQPrP1ax/LKCPdE3O1PkEWDJ2
-wbAraBYhBKvM1XApJFO5swRoPGk+RdxQv29tAABUVgD/R+gXiMo4mnQjt1pr
-M5eUzMiUc85k2itX2xdZGkYgLEABAIDxtyvJcYqjvH2G5MqWv+ElvlzJn6ny
-kkwYLHcGl2QE
-=td/u
------END PGP SIGNATURE-----
